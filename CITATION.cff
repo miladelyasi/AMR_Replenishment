@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite this repository and identify the version or commit used."
 type: software
-title: "AMR Replenishment: code and simulation data for shielded rolling-horizon optimization"
+title: "Benchmarking Immediate-Start Dispatch for Autonomous Mobile Robot Line-Side Replenishment in Robotic Compact Storage and Retrieval Systems: Code and Simulation Data"
 authors:
   - family-names: Elyasi
     given-names: Milad
     affiliation: "Özyeğin University"
-version: "1.0.0"
+version: "benchmark-2026-11"
+date-released: 2026-11-30
 repository-code: "https://github.com/miladelyasi/AMR_Replenishment"
-url: "https://github.com/miladelyasi/AMR_Replenishment"
-abstract: "Code, configurations, simulation outputs, statistical analyses, and experiment source snapshots for a rolling-horizon AMR replenishment benchmark comprising 1,700 executions, including 30 timing replays. Separate service-event learning diagnostics are also provided."
+url: "https://github.com/miladelyasi/AMR_Replenishment/releases/tag/benchmark-2026-11"
+abstract: "Simulator, synthetic instance configurations, seed-level outcomes, per-review logs, and analysis scripts for the immediate-start MILP and BatchGreedy replenishment benchmark."
 keywords:
   - autonomous mobile robots
   - line-side replenishment
